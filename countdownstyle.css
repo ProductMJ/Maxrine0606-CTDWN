@@ -1,0 +1,62 @@
+/* 1. Global Styles: Setting the mood */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f7f2; /* A soft off-white/cream color */
+    color: #333;
+    text-align: center;
+    padding: 50px 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #2c3e50;
+    font-family: 'Georgia', serif;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* 2. The Countdown Container */
+#countdown-container {
+    background: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Adds a soft "lift" off the page */
+}
+
+/* 3. The Timer Layout (Flexbox) */
+#timer {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Space between the time units */
+    flex-wrap: wrap; /* Ensures it looks good on mobile */
+}
+
+/* 4. Individual Time Units */
+#timer span {
+    display: inline-block;
+    min-width: 80px;
+    padding: 15px 5px;
+    background: #2c3e50; /* Elegant dark blue/grey */
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    border-radius: 8px;
+    /* Added a label effect using CSS after the number */
+}
+
+/* 5. The Celebration Message Styling */
+#celebration-message {
+    color: #d4af37; /* Metallic Gold color */
+    font-family: 'Georgia', serif;
+    font-size: 2.2rem;
+    margin-top: 20px;
+    animation: fadeIn 2s ease-in;
+}
+
+/* 6. Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
